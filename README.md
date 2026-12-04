@@ -1,5 +1,8 @@
 # Vela OS development releases
 
-Polymath publishes the Vela SDK, a local development emulator, checksums and third-party notices here. Use the developer kit to build television applications and the emulator to exercise the same application contracts used by Vela OS.
+Download the [Vela SDK and emulator](https://velaos.polymathlabs.xyz/releases/) to build native television applications and run them on an x86-64 Linux workstation. Each tagged release includes downloadable archives, SHA-256 files and the matching open-source materials for the guest. The release page contains a first-app walkthrough. No Vela or GitHub account is required to download the tools.
 
-Visit the [Vela website](https://velaos.polymathlabs.xyz/) for documentation and programme enrollment. Development tools are freely accessible. Commercial television production requires a separate paid manufacturer agreement with Polymath.
+- **Application and game developers** can keep track of a project, request an SDK or port review and read an engineering reply in the [developer workspace](https://velaos.polymathlabs.xyz/developers/).
+- **Manufacturers** can model Vela Standard or multiple Vela Performance configurations, keep board evaluations and request engineering review in the [manufacturer workspace](https://velaos.polymathlabs.xyz/manufacturers/). See the [recommended television specifications](https://velaos.polymathlabs.xyz/docs/oem/recommended-tv-hardware/).
+
+Polymath provides the software platform. Commercial television production requires a separate paid manufacturer agreement. Development tools are freely accessible.
