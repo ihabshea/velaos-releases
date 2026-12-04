@@ -6,3 +6,7 @@ Download the [Vela SDK and emulator](https://velaos.polymathlabs.xyz/releases/) 
 - **Manufacturers** can model Vela Standard or multiple Vela Performance configurations, keep board evaluations and request engineering review in the [manufacturer workspace](https://velaos.polymathlabs.xyz/manufacturers/). See the [recommended television specifications](https://velaos.polymathlabs.xyz/docs/oem/recommended-tv-hardware/).
 
 Polymath provides the software platform. Commercial television production requires a separate paid manufacturer agreement. Development tools are freely accessible.
+
+## Vela Browser pilot
+
+The [Vela Browser pilot](https://velaweb.polymathlabs.xyz/#download) is open to Android phone and tablet users and Debian 13 amd64 desktop users. The [browser release](https://github.com/ihabshea/velaos-releases/releases/tag/browser-pilot-0.1.0-1) includes the APK, the Debian installer and a SHA-256 checksum file. Browsing works without an account. Sign in with Vela to share saved pages across devices.
