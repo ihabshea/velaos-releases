@@ -9,4 +9,6 @@ Polymath provides the software platform. Commercial television production requir
 
 ## Vela Browser pilot
 
-The [Vela Browser pilot](https://velaweb.polymathlabs.xyz/#download) is open to Android phone and tablet users and Debian 13 amd64 desktop users. The [browser release](https://github.com/ihabshea/velaos-releases/releases/tag/browser-pilot-0.1.0-1) includes the APK, the Debian installer and a SHA-256 checksum file. Browsing works without an account. Sign in with Vela to share saved pages across devices.
+The [Vela Browser pilot](https://velaweb.polymathlabs.xyz/#pilot) is open to Android phone and tablet users and Debian 13 amd64 desktop users. The [browser release](https://github.com/ihabshea/velaos-releases/releases/tag/browser-pilot-0.1.0-1) includes the APK, the Debian installer and a SHA-256 checksum file. Browsing works without an account. Sign in with Vela to share saved pages across devices.
+
+For the Debian pilot, allow about 262 MB of downloads on first launch and 1.5 GiB of free space. On Android, the system WebView supplies the browser engine. Vela Sync sign-in is optional on both platforms.
