@@ -7,8 +7,13 @@ Download the [Vela SDK and emulator](https://velaos.polymathlabs.xyz/releases/) 
 
 Polymath provides the software platform. Commercial television production requires a separate paid manufacturer agreement. Development tools are freely accessible.
 
-## Vela Browser pilot
+## Vela Browser downloads
 
-The [Vela Browser pilot](https://velaweb.polymathlabs.xyz/#pilot) is open to Android phone and tablet users and Debian 13 amd64 desktop users. The [browser releases](https://github.com/ihabshea/velaos-releases/releases?q=browser-pilot) include the APK, the Debian installer and a SHA-256 checksum file. Browsing works without an account. Sign in with Vela to share saved pages across devices.
+The [browser download page](https://velaweb.polymathlabs.xyz/download/) lists the current installer for each platform, the SHA-256 digest and setup instructions.
 
-For the Debian pilot, allow about 262 MB of downloads on first launch and 1.5 GiB of free space. On Android, the system WebView supplies the browser engine. Vela Sync sign-in is optional on both platforms.
+| Platform | Current release |
+| --- | --- |
+| Android 10 or later, ARM64 phones and tablets | [Standalone Chromium 0.1.0-13 Development](https://github.com/ihabshea/velaos-releases/releases/tag/browser-chromium-pilot-0.1.0-13). Use the ARM64 APK on a compatible device. The x86_64 APK is for emulator testing. |
+| Debian 13 amd64 | [Vela Browser 0.1.4-1 Qt WebEngine pilot](https://github.com/ihabshea/velaos-releases/releases/tag/browser-desktop-0.1.4-1). The standalone Chromium build has a separate release track. |
+
+Browsing works without an account. Sign in to Vela Sync when you want to share saved pages across devices. Check the [platform status page](https://velaweb.polymathlabs.xyz/status/) for feature coverage and the [browser archive](https://velaweb.polymathlabs.xyz/releases/) for previous downloads.
